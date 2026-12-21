@@ -18,7 +18,6 @@
         <a class="brand" href="index.html">Hraj Folklor</a>
         <nav aria-label="Hlavní menu">
           <ul class="nav">
-          <li><a href="index.html">Folklor</a></li>
           <li><a href="articles.html">Články (6)</a></li>
           <li><a href="game.html" class="nav-game" aria-current="page">Hra ↗</a></li>
           </ul>
@@ -36,18 +35,11 @@
           </div>
         </div>
         <div class="game__actions">
-          <button class="btn btn--light" type="button" id="fullscreen">Celá obrazovka</button>
           <a class="btn btn--ghost" href="articles.html">Zpět do katalogu</a>
         </div>
       </div>
     </main>
 
     <script src="html5game/projekt_animace.js?VHFZB=1741463639"></script>
-    <script>
-      document.getElementById('fullscreen').addEventListener('click', function () {
-        var el = document.getElementById('gm4html5_div_id');
-        (el.requestFullscreen || el.webkitRequestFullscreen).call(el);
-      });
-    </script>
   </body>
 </html>
